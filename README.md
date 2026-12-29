@@ -25,3 +25,45 @@ Datunix is a premium neem stick startup
 <div class="order-wrap">
 <p class="price-line">Price per pack: <strong>₹40</strong></p>
 <form class="order-form" id="datunixOrder">
+<div><label for="customerName">Full name *</label><input id="customerName" name="customerName" autocomplete="name" required></div>
+<div><label for="customerPhone">Mobile number *</label><input id="customerPhone" name="customerPhone" type="tel" inputmode="numeric" pattern="[0-9+() -]{10,15}" autocomplete="tel" required></div>
+<div class="full"><label for="address">House / street / complete delivery address *</label><textarea id="address" name="address" autocomplete="street-address" required></textarea></div>
+<div><label for="village">Village / town / city *</label><input id="village" name="village" autocomplete="address-level2" required></div>
+<div><label for="district">District *</label><input id="district" name="district" required></div>
+<div><label for="state">State *</label><input id="state" name="state" autocomplete="address-level1" required></div>
+<div><label for="pincode">PIN code *</label><input id="pincode" name="pincode" inputmode="numeric" pattern="[0-9]{6}" maxlength="6" autocomplete="postal-code" required></div>
+<div><label for="quantity">Number of packs *</label><input id="quantity" name="quantity" type="number" min="1" max="99" value="1" required></div>
+<div><label for="notes">Landmark / extra instructions (optional)</label><input id="notes" name="notes"></div>
+<div class="full"><button type="submit">Send order request on WhatsApp</button><p class="form-help">Product price is ₹40 per pack. Delivery charges and availability will be confirmed by DATUNIX on WhatsApp. Your details are shared only when you press Send in WhatsApp.</p></div>
+</form></div></section>
+<section class="band" id="contact"><div class="eyebrow" style="color:#d9bd9b">Be part of the beginning</div><h2>Our journey starts here.</h2><p>DATUNIX is coming soon. Follow our updates on Instagram.</p><a class="btn" href="https://www.instagram.com/dhatunix_official/" target="_blank" rel="noopener">Follow DATUNIX on Instagram</a></section>
+</main>
+<div class="note">Concept website. Product availability and launch details will be announced after confirmation.</div>
+<footer><strong>DATUNIX</strong><span>Rooted in tradition. A new identity.</span><span>© 2026 DATUNIX</span></footer>
+<script>
+document.getElementById('datunixOrder').addEventListener('submit', function(event) {
+  event.preventDefault();
+  if (!this.reportValidity()) return;
+  const data = new FormData(this);
+  const quantity = Number(data.get('quantity'));
+  const total = quantity * 40;
+  const message = [
+    'DATUNIX — ORDER REQUEST',
+    '',
+    'Name: ' + data.get('customerName'),
+    'Mobile: ' + data.get('customerPhone'),
+    'Address: ' + data.get('address'),
+    'Village / Town / City: ' + data.get('village'),
+    'District: ' + data.get('district'),
+    'State: ' + data.get('state'),
+    'PIN code: ' + data.get('pincode'),
+    'Quantity: ' + quantity + ' pack(s)',
+    'Product amount: ₹' + total,
+    'Landmark / instructions: ' + (data.get('notes') || 'Not provided'),
+    '',
+    'Please confirm availability and delivery charges.'
+  ].join('\\n');
+  window.open('https://wa.me/918395020000?text=' + encodeURIComponent(message), '_blank', 'noopener');
+});
+</script>
+</body></html>
