@@ -35,7 +35,7 @@
 <div><label for="notes">Landmark / extra instructions (optional)</label><input id="notes" name="notes"></div>
 <div class="full"><button type="submit">Send order request on WhatsApp</button><p class="form-help">Product price is ₹40 per pack. Delivery charges and availability will be confirmed by DATUNIX on WhatsApp. Your details are shared only when you press Send in WhatsApp.</p></div>
 </form></div></section>
-<section class="band" id="contact"><div class="eyebrow" style="color:#d9bd9b">Be part of the beginning</div><h2>Our journey starts here.</h2><p>DATUNIX is coming soon. Follow our updates on Instagram.</p><a class="btn" href="https://www.instagram.com/dhatunix_official/" target="_blank" rel="noopener">Follow DATUNIX on Instagram</a></section>
+<section class="band" id="contact"><div class="eyebrow" style="color:#d9bd9b">Be part of the beginning</div><h2>Our journey starts here.</h2><p>DATUNIX is coming soon. Follow our updates on Instagram.</p><a class="btn" href="https://www.instagram.com/datunix_official/" target="_blank" rel="noopener">Follow DATUNIX on Instagram</a></section>
 </main>
 <div class="note">Concept website. Product availability and launch details will be announced after confirmation.</div>
 <footer><strong>DATUNIX</strong><span>Rooted in tradition. A new identity.</span><span>© 2026 DATUNIX</span></footer>
